@@ -1,0 +1,19 @@
+{
+    "examSlots": {
+        "E1": 1,
+        "E2": 2,
+        "E3": 3,
+        "E4": 3,
+        "E5": 4
+    },
+    "groupStudents": [],
+    "ordering": "Input order",
+    "processingOrder": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+    ],
+    "slotCount": 4
+}

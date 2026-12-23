@@ -1,0 +1,13 @@
+*.exe
+*.o
+test_data_tmp/
+
+# Qt Creator / IDE files (generated, specific to one computer)
+build/
+build-*/
+.qtcreator/
+*.pro.user*
+.vscode/
+
+# Private copy of the real student data
+data_real/

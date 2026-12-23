@@ -1,0 +1,42 @@
+[
+    {
+        "code": "COE423",
+        "name": "Computer Architecture",
+        "students": [
+            "S3",
+            "S2",
+            "S1"
+        ]
+    },
+    {
+        "code": "COE418",
+        "name": "Database Systems",
+        "students": [
+            "S3",
+            "S2",
+            "S1"
+        ]
+    },
+    {
+        "code": "ELE537",
+        "name": "Communication Systems",
+        "students": [
+            "S2",
+            "S1"
+        ]
+    },
+    {
+        "code": "COE321",
+        "name": "Logic Design",
+        "students": [
+            "S3"
+        ]
+    },
+    {
+        "code": "GNE303",
+        "name": "Engineering Ethics",
+        "students": [
+            "S3"
+        ]
+    }
+]
