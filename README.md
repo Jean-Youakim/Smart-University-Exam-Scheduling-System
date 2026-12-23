@@ -49,7 +49,7 @@ Makefile               Console and test build commands
 
 - C++17 compiler
 - Make or `mingw32-make` for the console version
-- Qt 6 and Qt Creator for the GUI
+- QT 6 and Qt Creator for the GUI
 
 ## Build and Run
 
